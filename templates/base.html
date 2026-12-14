@@ -6,6 +6,9 @@
     <link rel="stylesheet" href="../static/css/main.css" />
     <link rel="stylesheet" href="../static/css/theme.css" />
     <title>{% block title %}{% endblock %}</title>
+    <meta name="description" content="{% block description %}{% endblock %}" />
+    <link rel="canonical" href="{{ canonical_url }}" />
+    {% block structured_data %}{% endblock %}
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
@@ -14,7 +17,7 @@
   <body>
     <nav>
       <div class="menu-bar-container">
-        <a href="{{ url_for('home') }}" title="Back to home">
+        <a href="{{ url_for('index') }}" title="Back to home">
           <img
             src="../static/imgs/logo_c_inverted_no_bg.png"
             alt=""

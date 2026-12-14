@@ -1,5 +1,23 @@
-{% extends "base.html" %} {% block title %}XuLiang Qi | Software Developer |
-Machine Learning Engineer{% endblock %} {% block content %}
+{% extends "base.html" %}
+{% block title %}XuLiang Qi | Software Developer &amp; Machine Learning Engineer{% endblock %}
+{% block description %}Explore XuLiang Qi’s portfolio of software development and machine learning projects, including text generation and motor fault detection.{% endblock %}
+{% block structured_data %}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "XuLiang Qi",
+    "alternateName": "XuLiangQi",
+    "url": {{ canonical_url | tojson }},
+    "jobTitle": ["Software Developer", "Machine Learning Engineer"],
+    "sameAs": [
+      "https://github.com/XuLiangQi",
+      "https://www.linkedin.com/in/xuliang-qi/"
+    ]
+  }
+</script>
+{% endblock %}
+{% block content %}
 <section class="info-container">
   <div class="info-text-container">
     <h1 class="home-title">XuLiang Qi</h1>
